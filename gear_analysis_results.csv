@@ -1,0 +1,68 @@
+Section,Parameter,Value
+Gear_Summary,Material,AISI 4140 Steel
+Gear_Summary,Teeth (Z),18
+Gear_Summary,Module (m) [mm],2.5
+Gear_Summary,Pressure Angle (alpha) [deg],20.0
+Gear_Summary,Pitch Diameter (d) [mm],45.0
+Gear_Summary,Base Diameter (db) [mm],42.286
+Gear_Summary,Outer Radius (ra) [mm],25.0
+Gear_Summary,Root Radius (rf) [mm],19.375
+Gear_Summary,Involute inv(alpha),0.0149
+Gear_Summary,Min Teeth (Z_min),17.1
+Gear_Summary,Undercut Free,True
+Gear_Summary,Pitch Velocity v [m/s],2.827
+Gear_Summary,Dynamic Factor Kv,1.471
+Gear_Summary,Tangential Load Wt [N],666.67
+Gear_Summary,Lewis Bending Stress [MPa],100.74
+Gear_Summary,Hertzian Contact Stress [MPa],813.31
+Gear_Summary,Approx Mass [kg],0.1315
+Backlash_Tolerance,Quality Grade,Q7 (approximate)
+Backlash_Tolerance,Center Distance C [mm],57.5
+Backlash_Tolerance,Center Distance Tolerance [mm],±0.0489
+Backlash_Tolerance,Recommended Backlash jt_min [mm],0.1037
+Backlash_Tolerance,Recommended Backlash jt_max [mm],0.219
+Backlash_Tolerance,Tooth Thickness Upper Dev Esn [mm],-0.0519
+Backlash_Tolerance,Tooth Thickness Lower Dev Esi [mm],-0.1095
+Backlash_Tolerance,Single Pitch Tolerance fpt [µm],26.0
+Backlash_Tolerance,Total Radial Runout Fr [µm],57.2
+Shaft_Key_Bearing,Resultant Gear Force [N],709.5
+Shaft_Key_Bearing,Max Bending Moment [N·m],21.28
+Shaft_Key_Bearing,Min Required Shaft Dia [mm],10.41
+Shaft_Key_Bearing,Recommended Shaft Dia [mm],12
+Shaft_Key_Bearing,DIN 6885 Key (b x h) [mm],4 x 4
+Shaft_Key_Bearing,Recommended Key Length [mm],10.8
+Shaft_Key_Bearing,Key Shear Safety Factor,4.49
+Shaft_Key_Bearing,Key Crushing Safety Factor,3.89
+Shaft_Key_Bearing,Bearing Radial Load [kN],0.355
+Shaft_Key_Bearing,Bearing Dynamic Rating C [kN],19.5
+Shaft_Key_Bearing,Bearing L10 Life [M rev],166121.2
+Shaft_Key_Bearing,Bearing L10h Life [hours],2307239.0
+Fatigue_Life,Lewis Stress σb [MPa],100.74
+Fatigue_Life,Bending Endurance Limit [MPa],320.0
+Fatigue_Life,Bending Fatigue Status,Infinite Life (> 10^7 cycles)
+Fatigue_Life,Hertz Stress σH [MPa],813.31
+Fatigue_Life,Contact Endurance Limit [MPa],1150.0
+Fatigue_Life,Contact Fatigue Status,Infinite Life (> 10^7 cycles)
+Fatigue_Life,Governing Fatigue Life,Infinite (> 10^7 cycles)
+Fatigue_Life,Governing Cycles,Infinite
+Fatigue_Life,Governing Hours @RPM,Infinite
+Thermal_Lubrication,Input Power [W],1885.0
+Thermal_Lubrication,Pitch Line Velocity v [m/s],2.827
+Thermal_Lubrication,Mesh Friction Loss [W],27.02
+Thermal_Lubrication,Bearing & Churning Loss [W],22.62
+Thermal_Lubrication,Total Heat Generation Q [W],49.64
+Thermal_Lubrication,Estimated Mesh Efficiency [%],97.37
+Thermal_Lubrication,Estimated Oil Temp [°C],48.6
+Thermal_Lubrication,Thermal Status,SAFE (< 85°C)
+Thermal_Lubrication,Recommended Oil Grade,ISO VG 150
+Thermal_Lubrication,Lubrication Method,Oil Splash / Bath
+Multistage_Gearbox,Num Stages,2
+Multistage_Gearbox,Overall Gear Ratio,3.63
+Multistage_Gearbox,Overall Efficiency [%],94.13
+Multistage_Gearbox,Input Power [kW],1.885
+Multistage_Gearbox,Output Power [kW],1.774
+Multistage_Gearbox,Power Loss [W],110.7
+Multistage_Gearbox,Output Speed [RPM],330.61
+Multistage_Gearbox,Output Torque [N·m],51.25
+Multistage_Gearbox,Stage_1,"{'Stage': 1, 'Z_pinion': 18, 'Z_gear': 28, 'Module [mm]': 2.5, 'Stage Ratio': 1.556, 'Center Dist [mm]': 57.5, 'In RPM': 1200.0, 'Out RPM': 771.4, 'Out Torque [N·m]': 22.64, 'Stage Eff [%]': 97.02}"
+Multistage_Gearbox,Stage_2,"{'Stage': 2, 'Z_pinion': 18, 'Z_gear': 42, 'Module [mm]': 3.0, 'Stage Ratio': 2.333, 'Center Dist [mm]': 90.0, 'In RPM': 771.4, 'Out RPM': 330.6, 'Out Torque [N·m]': 51.25, 'Stage Eff [%]': 97.02}"

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpurGear-DL-360-Kinematics v6.0 — Documentation</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0284c7, #6b21a8); padding: 3rem 1.5rem; text-align: center; }
+    header h1 { margin: 0; font-size: 2.2rem; color: #fff; }
+    header p { max-width: 720px; margin: 0.75rem auto 1.25rem; color: #e0f2fe; }
+    .btn { display: inline-block; padding: 0.65rem 1.25rem; background: #0f172a; color: #38bdf8; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 0.3rem; border: 1px solid #38bdf8; }
+    .btn:hover { background: #1e293b; }
+    main { max-width: 1050px; margin: 2rem auto; padding: 0 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 1.25rem; }
+    .card h3 { margin-top: 0; color: #38bdf8; }
+    code, pre { background: #020617; color: #7dd3fc; padding: 0.2rem 0.4rem; border-radius: 6px; font-size: 0.9rem; }
+    pre { padding: 1rem; overflow-x: auto; border: 1px solid #1e293b; }
+    .note { background: #172554; border-left: 4px solid #38bdf8; padding: 1rem; border-radius: 6px; margin: 1.5rem 0; }
+    footer { text-align: center; padding: 2rem; color: #64748b; border-top: 1px solid #1e293b; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚙️ SpurGear-DL-360-Kinematics (v6.0)</h1>
+    <p>Exact Involute Spur, Helical &amp; Bevel Gear Engineering • Simplified Lewis/Hertz Stress • Backlash, Shaft/Key/Bearing, Multi-Stage Gearbox, Fatigue &amp; Thermal Suite • Interactive 3D &amp; Deep Learning</p>
+    <a class="btn" href="interactive_3d_gear.html">🧊 Launch Interactive 3D Gear Viewer</a>
+    <a class="btn" href="#quickstart">🚀 Quick Start</a>
+  </header>
+  <main>
+    <div class="note">
+      <strong>Engineering Scope Note:</strong> Stress calculations use simplified Lewis/Hertz equations (not full ISO 6336 / AGMA 2001 production ratings). The tooth stress colour map is an <em>illustrative analytical plot (not FEA)</em>, and CNN fault classifiers use synthetic datasets for educational demonstration.
+    </div>
+
+    <h2>Core Capabilities</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🔧 Engineering Suite</h3>
+        <p>Exact involute geometry (Z &ge; 18), backlash &amp; approximate tolerances, ASME shaft/key/bearing L10 sizing, 2/3-stage gear train efficiency, Basquin fatigue life, and thermal/ISO VG oil recommendations.</p>
+      </div>
+      <div class="card">
+        <h3>📊 3D Visuals &amp; Animations</h3>
+        <p>Browser-based interactive 3D Plotly viewer, 2D &amp; 3D 360&deg; rotational GIFs, meshing contact-point &amp; force-vector animations, illustrative tooth stress maps, and 3D stress surfaces.</p>
+      </div>
+      <div class="card">
+        <h3>🤖 Deep Learning &amp; FFT</h3>
+        <p>Residual multi-harmonic neural network (<code>SpurGearNetV2</code>) for involute boundary approximation plus a Vibration + FFT 1D-CNN fault classifier.</p>
+      </div>
+      <div class="card">
+        <h3>📦 CAD, Data &amp; DevOps</h3>
+        <p>AutoCAD DXF, 3D-printable STL, formatted Excel &amp; CSV exports, ReportLab PDF design reports, YAML CLI, Streamlit web app, Docker &amp; GitHub Actions CI/Pages.</p>
+      </div>
+    </div>
+
+    <h2 id="quickstart">Quick Start</h2>
+    <pre><code># 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Run full design pipeline from YAML config
+python cli.py --config config.yaml
+
+# 3. Launch Interactive Streamlit Studio
+streamlit run app.py
+
+# 4. Or run via Docker
+docker compose up --build</code></pre>
+  </main>
+  <footer>
+    SpurGear-DL-360-Kinematics v6.0 &bull; MIT License
+  </footer>
+</body>
+</html>

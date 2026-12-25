@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  gear-studio:
+    build: .
+    container_name: spurgear-dl-studio
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./output:/app/output
+      - ./config.yaml:/app/config.yaml
+    restart: unless-stopped
